@@ -1,0 +1,7 @@
+# 已在 Python 3.12 环境中验证。SmolVLA 需要 Transformers 可选依赖。
+lerobot[transformers-dep]==0.5.0
+# 5.16.1 会触发 LeRobot 0.5.0 的 GR00T dataclass 导入错误。
+transformers==5.3.0
+h5py
+Pillow
+pytest

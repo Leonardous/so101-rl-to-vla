@@ -1,0 +1,7 @@
+datasets/
+logs/
+models/
+outputs/
+__pycache__/
+*.pyc
+.venv-lerobot/
